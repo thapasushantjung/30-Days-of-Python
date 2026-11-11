@@ -83,19 +83,4 @@ print(family_members)
 siblings = family_members[2:]
 print(siblings)
 
-# Create fruits, vegetables and animal products tuples. Join the three tuples and assign it to a variable called food_stuff_tp. 
 
-fruits = ('salifa', 'banana', 'orange', 'passiont')
-vegetables = ('tomato', 'cabbage', 'chilly', 'garlic')
-animal_products = ('milk', 'curd', 'ghee')
-food_stuff_tp = fruits + vegetables + animal_products
-
-food_stuff_lt = list(food_stuff_tp) 
-print(food_stuff_lt)
-
-print('orange' in food_stuff_lt)
-print('pineapple' in food_stuff_lt)
-
-nordic_countries = ('Denmark', 'Finland','Iceland', 'Norway', 'Sweden')
-print('Estonia' in nordic_countries)
-print('Iceland' in nordic_countries)
