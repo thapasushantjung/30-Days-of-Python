@@ -1,5 +1,3 @@
-from ast import compare
-from typing import ContextManager
 
 
 letter = 'p'
