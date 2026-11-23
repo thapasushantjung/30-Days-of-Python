@@ -81,90 +81,90 @@ else:
     print('Access Denied!')
 
 
-# #          ╭──────────────────────────────────────────────────────────╮
-# #          │                    Exercises: Level 1                    │
-# #          ╰──────────────────────────────────────────────────────────╯
-#
-# # NO 1
-# age = input('Enter your age:') 
-# age = int(age)
-# if age >= 18:
-#     print('You are old enough to drive')
-# else:
-#     print('You are missing', 18 - age, 'years to be old enough to drive')
-#
-#
-# # NO 2
-# my_age = 30
-# your_age = int(input('Enter your age: '))
-#
-# if my_age > your_age or your_age > my_age:
-#     if abs(my_age - your_age) == 1:
-#         print('Only a year Difference')
-#     else:
-#         print(abs(my_age - your_age),'years difference.')
-# else:
-#     print('Our age is the same.')
-#
-# # NO 3
-# a = int(input('Enter number one: '))
-# b = int(input('Enter number two: '))
-#
-# if a > b:
-#     print(a, 'is greater than', b)
-# elif b > a:
-#     print(b, 'is greater than', a)
-# else:
-#     print(a, 'is equal to', b)
-#
-#
-# #          ╭──────────────────────────────────────────────────────────╮
-# #          │                    Exercises: Level 2                    │
-# #          ╰──────────────────────────────────────────────────────────╯
-#
-# # No 1
-#
-# grade = int(input('Enter the score to get the grade: '))
-#
-# if grade >= 90 and grade <= 100:
-#     print('You\'ve got grade A ')
-# elif grade >= 80 and grade < 90:
-#     print('You\'ve got grade B ')
-# elif grade >= 70 and grade < 80:
-#     print('You\'ve got grade C ')
-# elif grade >= 60 and grade < 70:
-#     print('You\'ve got grade D ')
-# elif grade >= 0 and grade < 60:
-#     print('You\'ve got grade F ')
-# else:
-#     print('Enter correct scores!')
-#
-# # No 2
-#
-# month = input('Enter the month: ').strip().lower()
-#
-# if month == 'september' or month == 'october' or month == 'november':
-#     print('The season is Autumn')
-# elif month == 'december' or month == 'january' or month == 'february':
-#     print('The season is Winter')
-# elif month == 'march' or month == 'april' or month == 'may':
-#     print('The season is Spring')
-# elif month == 'june' or month == 'july' or month == 'august':
-#     print('The season is Summer')
-# else:
-#     print('Please enter the season right.')
-#
-# # No 3
-#
-# fruits = ['banana', 'orange', 'mango', 'lemon']
-#
-# fruit = input('Enter the fruit: ').strip().lower()
-#
-# if fruit in fruits:
-#     print('That fruit already exist')
-# else:
-#     fruits.append(fruit)
-#     print(fruits)
+#          ╭──────────────────────────────────────────────────────────╮
+#          │                    Exercises: Level 1                    │
+#          ╰──────────────────────────────────────────────────────────╯
+
+# NO 1
+age = input('Enter your age:') 
+age = int(age)
+if age >= 18:
+    print('You are old enough to drive')
+else:
+    print('You are missing', 18 - age, 'years to be old enough to drive')
+
+
+# NO 2
+my_age = 30
+your_age = int(input('Enter your age: '))
+
+if my_age > your_age or your_age > my_age:
+    if abs(my_age - your_age) == 1:
+        print('Only a year Difference')
+    else:
+        print(abs(my_age - your_age),'years difference.')
+else:
+    print('Our age is the same.')
+
+# NO 3
+a = int(input('Enter number one: '))
+b = int(input('Enter number two: '))
+
+if a > b:
+    print(a, 'is greater than', b)
+elif b > a:
+    print(b, 'is greater than', a)
+else:
+    print(a, 'is equal to', b)
+
+
+#          ╭──────────────────────────────────────────────────────────╮
+#          │                    Exercises: Level 2                    │
+#          ╰──────────────────────────────────────────────────────────╯
+
+# No 1
+
+grade = int(input('Enter the score to get the grade: '))
+
+if grade >= 90 and grade <= 100:
+    print('You\'ve got grade A ')
+elif grade >= 80 and grade < 90:
+    print('You\'ve got grade B ')
+elif grade >= 70 and grade < 80:
+    print('You\'ve got grade C ')
+elif grade >= 60 and grade < 70:
+    print('You\'ve got grade D ')
+elif grade >= 0 and grade < 60:
+    print('You\'ve got grade F ')
+else:
+    print('Enter correct scores!')
+
+# No 2
+
+month = input('Enter the month: ').strip().lower()
+
+if month == 'september' or month == 'october' or month == 'november':
+    print('The season is Autumn')
+elif month == 'december' or month == 'january' or month == 'february':
+    print('The season is Winter')
+elif month == 'march' or month == 'april' or month == 'may':
+    print('The season is Spring')
+elif month == 'june' or month == 'july' or month == 'august':
+    print('The season is Summer')
+else:
+    print('Please enter the season right.')
+
+# No 3
+
+fruits = ['banana', 'orange', 'mango', 'lemon']
+
+fruit = input('Enter the fruit: ').strip().lower()
+
+if fruit in fruits:
+    print('That fruit already exist')
+else:
+    fruits.append(fruit)
+    print(fruits)
 
 
 #          ╭──────────────────────────────────────────────────────────╮
