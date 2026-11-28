@@ -1,5 +1,6 @@
 import math
 import cmath
+from countries_data import country_data
 #          ╭──────────────────────────────────────────────────────────╮
 #          │               Function without Parameters                │
 #          ╰──────────────────────────────────────────────────────────╯
@@ -344,3 +345,147 @@ def calculate_mode(lst):
     mode = 3* calculate_median(lst) - 2 * calculate_mean(lst)
     return mode
 print(calculate_mode([2,4,5,5,6,7,7,9]))
+
+
+def calculate_range(lst):
+    lst.sort()
+    maxx = lst[-1]
+    least = lst[0]
+    range = maxx - least
+    return range
+print(calculate_range([3,4,4,5,69,7,8,9,23,78]))
+
+def calculate_variance(lst):
+    mean = calculate_mean(lst)
+    sum = 0
+    for value in lst:
+        sum += (value - mean)**2
+    variance = sum / len(lst)
+    return variance
+
+print(calculate_variance([2, 4, 4, 4, 5, 5, 7, 9]))
+
+def calculate_std(lst):
+    variance = calculate_variance(lst)
+    std = math.sqrt(variance)
+    return std
+print(calculate_std([2, 4, 4, 4, 5, 5, 7, 9]))
+
+
+# No 4
+def greet(name = 'Guest'):
+    print(f'Hello {name}!')
+greet()
+
+# No 5
+def show_args(**args):
+    final_sen = '# Received:'
+    for key,value in args.items():
+        final_sen += f' {key}: {value},'
+    print(final_sen[:-1])
+show_args(name = 'ALice', age = 20, city = 'New York')
+
+
+#          ╭──────────────────────────────────────────────────────────╮
+#          │                    Exercises: Level 3                    │
+#          ╰──────────────────────────────────────────────────────────╯
+
+# No 1
+def is_prime(num):
+    count = 0
+    for value in range(1,num+1):
+        if num % value == 0:
+            count += 1
+    if count == 2:
+        return 'It is a prime number!'
+    else:
+        return 'It is a composite number!'
+print(is_prime(24))
+print(is_prime(23))
+
+# No 2
+def is_unique(lst):
+    st = set(lst)
+    if len(lst) == len(st):
+        return 'All items are unique items in list.'
+    else:
+        return 'Items in the list are not unique'
+print(is_unique([23, 23, 45]))
+print(is_unique(['Mango', 'Guava', 'Apple', 'Banana', 'Mango']))
+print(is_unique(['Mango', 'Guava', 'Apple', 'Banana']))
+
+
+# No 3
+def is_same_dt(lst):
+    same = True
+    for value in lst:
+        for value1 in lst:
+            if type(value) != type(value1):
+                same = False
+    return f'Same data type: {same}'
+
+print(is_same_dt([1,'Hello']))
+print(is_same_dt([1,2]))
+print(is_same_dt(['a', 'b', 'c']))
+
+# No 4
+def is_valid_var(var):
+    return f'Valid: {var.isidentifier()
+}'
+print(is_valid_var('_30_names'))
+print(is_valid_var('30_names'))
+print(is_valid_var('names'))
+
+
+
+# No 5
+def most_spoken_languages(num):
+    languages = []
+    for countries in country_data:
+        for key in countries:
+            if key == 'languages':
+                languages += countries[key]
+
+    unique_languages = list(set(languages))
+
+    lang_data = []
+    for u_lang in unique_languages:
+        count = 0
+        for lang in languages:
+            if u_lang == lang:
+                count += 1
+        lang_data.append((count,u_lang))
+    lang_data.sort(reverse=True)
+    return lang_data[:num]
+
+print(most_spoken_languages(10))
+
+def most_populated_countries(num):
+    country_population = {}
+    for countries in country_data:
+        for key in countries:
+            if key == 'population':
+                country_population[countries['name']] = countries[key]
+
+    print(country_population)
+    print('\n\n\n')
+
+    top_country_population = []
+
+    for _ in range(0,num):
+        max_value = 0
+        country = ''
+        for key,value in country_population.items():
+            is_maximum = True
+            for key1,value2 in country_population.items():
+
+                if value2 > value:
+                    is_maximum = False
+                    break;
+            if is_maximum:
+                max_value = value
+                country = key
+        top_country_population.append((max_value,country))
+        country_population.pop(country)
+    return top_country_population
+print(most_populated_countries(20))
