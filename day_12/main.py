@@ -1,17 +1,16 @@
 import os
-from random import random, randint
+from random import random, randint, shuffle
 import string
 import math
 from statistics import *
 import sys
-from mymodule import generate_full_name as gen_name
-
+import mymodule
 #          ╭──────────────────────────────────────────────────────────╮
 #          │        Import Fuctions from a Module and Renaming        │
 #          ╰──────────────────────────────────────────────────────────╯
 
 
-print(gen_name('Sushant', 'Thapa'))
+print(mymodule.generate_full_name('Sushant', 'Thapa'))
 
 
 #          ╭──────────────────────────────────────────────────────────╮
@@ -27,9 +26,9 @@ print(os.getcwd())
 #          │                        Sys Module                        │
 #          ╰──────────────────────────────────────────────────────────╯
 
-print(f'Welcome {sys.argv[1]}. Enjoy {sys.argv[2]} challenge!')
-print(sys.path)
-print(sys.maxsize)
+# print(f'Welcome {sys.argv[1]}. Enjoy {sys.argv[2]} challenge!')
+# print(sys.path)
+# print(sys.maxsize)
 
 
 #          ╭──────────────────────────────────────────────────────────╮
@@ -73,7 +72,44 @@ print(random)
 print(randint(5,20))
 
 #          ╭──────────────────────────────────────────────────────────╮
+#          │                    Exercises: Level 1                    │
+#          ╰──────────────────────────────────────────────────────────╯
+
+# No 1
+print(mymodule.generate_user_name())
+
+
+# No 2
+# print(mymodule.user_id_gen_by_user())
+
+# No 3
+print(mymodule.rgb_color_gen())
+
+
+#          ╭──────────────────────────────────────────────────────────╮
 #          │                    Exercises: Level 2                    │
 #          ╰──────────────────────────────────────────────────────────╯
+
+# No 1
+print(mymodule.list_of_hexa_colors(20))
+
+
+# No 2
+print(mymodule.list_of_rgb_colors(50))
+
+# No 3
+print(mymodule.generate_colors('hexa', 3))
+print(mymodule.generate_colors('rgb', 5))
+
+
+#          ╭──────────────────────────────────────────────────────────╮
+#          │                    Exercises: Level 3                    │
+#          ╰──────────────────────────────────────────────────────────╯
+
+# No 1
+print(mymodule.shuffle_list([1,2,3,4,5,6]))
+
+# No 2
+print(mymodule.rand_list_svn())
 
 
